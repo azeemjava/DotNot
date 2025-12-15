@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "WebApplication10.Controllers.StudentController",
+    "Method": "AddCourseWithTransaction",
+    "RelativePath": "api/Student/AddCourseWithTransaction",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "WebApplication10.Request.StudentRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

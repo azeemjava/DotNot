@@ -1,0 +1,8 @@
+C:\Users\arobi\source\repos\Hierarchy\WebApplication6\obj\Debug\net8.0\Hierarchy.csproj.AssemblyReference.cache
+C:\Users\arobi\source\repos\Hierarchy\WebApplication6\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\arobi\source\repos\Hierarchy\WebApplication6\obj\Debug\net8.0\Hierarchy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arobi\source\repos\Hierarchy\WebApplication6\obj\Debug\net8.0\Hierarchy.AssemblyInfoInputs.cache
+C:\Users\arobi\source\repos\Hierarchy\WebApplication6\obj\Debug\net8.0\Hierarchy.AssemblyInfo.cs
+C:\Users\arobi\source\repos\Hierarchy\WebApplication6\obj\Debug\net8.0\Hierarchy.csproj.CoreCompileInputs.cache
+C:\Users\arobi\source\repos\Hierarchy\WebApplication6\obj\Debug\net8.0\Hierarchy.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\arobi\source\repos\Hierarchy\WebApplication6\obj\Debug\net8.0\Hierarchy.MvcApplicationPartsAssemblyInfo.cache

@@ -1,0 +1,16 @@
+﻿namespace OneToOne.Model
+{
+    public class User
+    {
+
+        public int id { get; set; }
+
+        public string name { get; set; }
+
+        public int age { get; set; }
+
+        public string gender { get; set; }
+
+       // public Adhar adhar { get; set; }    
+    }
+}

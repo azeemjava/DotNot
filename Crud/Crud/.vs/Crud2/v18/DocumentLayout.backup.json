@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell\\Downloads\\Dot Net\\Dot Net\\Dot Net\\Crud\\Crud\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\Crud2.csproj|c:\\users\\dell\\downloads\\dot net\\dot net\\dot net\\crud\\crud\\crud2\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\Crud2.csproj|solutionrelative:crud2\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\Crud2.csproj|c:\\users\\dell\\downloads\\dot net\\dot net\\dot net\\crud\\crud\\crud2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\Crud2.csproj|solutionrelative:crud2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\Crud2.csproj|c:\\users\\dell\\downloads\\dot net\\dot net\\dot net\\crud\\crud\\crud2\\model\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\Crud2.csproj|solutionrelative:crud2\\model\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\Crud2.csproj|c:\\users\\dell\\downloads\\dot net\\dot net\\dot net\\crud\\crud\\crud2\\request\\courserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\Crud2.csproj|solutionrelative:crud2\\request\\courserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\Crud2.csproj|c:\\users\\dell\\downloads\\dot net\\dot net\\dot net\\crud\\crud\\crud2\\database\\newdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\Crud2.csproj|solutionrelative:crud2\\database\\newdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\Crud2.csproj|c:\\users\\dell\\downloads\\dot net\\dot net\\dot net\\crud\\crud\\crud2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\Crud2.csproj|solutionrelative:crud2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\Dot Net\\Dot Net\\Dot Net\\Crud\\Crud\\Crud2\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "Crud2\\Controllers\\CourseController.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\Dot Net\\Dot Net\\Dot Net\\Crud\\Crud\\Crud2\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "Crud2\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAswAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T08:49:15.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\Dot Net\\Dot Net\\Dot Net\\Crud\\Crud\\Crud2\\Model\\Course.cs",
+              "RelativeDocumentMoniker": "Crud2\\Model\\Course.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\Dot Net\\Dot Net\\Dot Net\\Crud\\Crud\\Crud2\\Model\\Course.cs",
+              "RelativeToolTip": "Crud2\\Model\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T08:49:16.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NewDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\Dot Net\\Dot Net\\Dot Net\\Crud\\Crud\\Crud2\\Database\\NewDbContext.cs",
+              "RelativeDocumentMoniker": "Crud2\\Database\\NewDbContext.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\Dot Net\\Dot Net\\Dot Net\\Crud\\Crud\\Crud2\\Database\\NewDbContext.cs",
+              "RelativeToolTip": "Crud2\\Database\\NewDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T08:49:16.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\Dot Net\\Dot Net\\Dot Net\\Crud\\Crud\\Crud2\\appsettings.json",
+              "RelativeDocumentMoniker": "Crud2\\appsettings.json",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\Dot Net\\Dot Net\\Dot Net\\Crud\\Crud\\Crud2\\appsettings.json",
+              "RelativeToolTip": "Crud2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-13T08:49:16.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\Dot Net\\Dot Net\\Dot Net\\Crud\\Crud\\Crud2\\Program.cs",
+              "RelativeDocumentMoniker": "Crud2\\Program.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\Dot Net\\Dot Net\\Dot Net\\Crud\\Crud\\Crud2\\Program.cs",
+              "RelativeToolTip": "Crud2\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T08:49:16.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CourseRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\Dot Net\\Dot Net\\Dot Net\\Crud\\Crud\\Crud2\\Request\\CourseRequest.cs",
+              "RelativeDocumentMoniker": "Crud2\\Request\\CourseRequest.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\Dot Net\\Dot Net\\Dot Net\\Crud\\Crud\\Crud2\\Request\\CourseRequest.cs",
+              "RelativeToolTip": "Crud2\\Request\\CourseRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T08:49:16.043Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

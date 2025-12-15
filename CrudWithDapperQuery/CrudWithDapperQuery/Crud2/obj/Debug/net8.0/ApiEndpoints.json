@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "Crud2.Controllers.CourseController",
+    "Method": "GetCoursesAsync",
+    "RelativePath": "api/Course/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "EmployeeHirarcheyStep1Controller",
+    "Method": "CreateStudent",
+    "RelativePath": "api/EmployeeHirarcheyStep1/AddEmployee",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "WebApplication6.Request.EmployeeRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplication6.Controllers.EmployeeHirarcheyStep2Controller",
+    "Method": "GetHierarchyWithCEO",
+    "RelativePath": "api/EmployeeHirarcheyStep2/GetHierarchyWithCEO/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

@@ -1,0 +1,176 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\arobi\\source\\repos\\CrudWithDapperQuery\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\CrudWithDapperQuery.csproj|c:\\users\\arobi\\source\\repos\\crudwithdapperquery\\crud2\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\CrudWithDapperQuery.csproj|solutionrelative:crud2\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\CrudWithDapperQuery.csproj|c:\\users\\arobi\\source\\repos\\crudwithdapperquery\\crud2\\service\\sqlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\CrudWithDapperQuery.csproj|solutionrelative:crud2\\service\\sqlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\CrudWithDapperQuery.csproj|c:\\users\\arobi\\source\\repos\\crudwithdapperquery\\crud2\\sqlquery\\course\\userresource.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\CrudWithDapperQuery.csproj|solutionrelative:crud2\\sqlquery\\course\\userresource.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\CrudWithDapperQuery.csproj|c:\\users\\arobi\\source\\repos\\crudwithdapperquery\\crud2\\sqlquery\\course\\userresource.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\CrudWithDapperQuery.csproj|solutionrelative:crud2\\sqlquery\\course\\userresource.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\CrudWithDapperQuery.csproj|c:\\users\\arobi\\source\\repos\\crudwithdapperquery\\crud2\\model\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\CrudWithDapperQuery.csproj|solutionrelative:crud2\\model\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\CrudWithDapperQuery.csproj|c:\\users\\arobi\\source\\repos\\crudwithdapperquery\\crud2\\database\\newdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\CrudWithDapperQuery.csproj|solutionrelative:crud2\\database\\newdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\CrudWithDapperQuery.csproj|c:\\users\\arobi\\source\\repos\\crudwithdapperquery\\crud2\\sqlquery\\course\\sql\\getcourse.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\CrudWithDapperQuery.csproj|solutionrelative:crud2\\sqlquery\\course\\sql\\getcourse.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\CrudWithDapperQuery.csproj|c:\\users\\arobi\\source\\repos\\crudwithdapperquery\\crud2\\service\\iservice\\isqlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\CrudWithDapperQuery.csproj|solutionrelative:crud2\\service\\iservice\\isqlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\CrudWithDapperQuery.csproj|c:\\users\\arobi\\source\\repos\\crudwithdapperquery\\crud2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\CrudWithDapperQuery.csproj|solutionrelative:crud2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\CrudWithDapperQuery.csproj|c:\\users\\arobi\\source\\repos\\crudwithdapperquery\\crud2\\sqlquery\\course\\sql\\getcourse.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{C2140B01-931F-41A2-B0E6-70EE3AF7AA50}|Crud2\\CrudWithDapperQuery.csproj|solutionrelative:crud2\\sqlquery\\course\\sql\\getcourse.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:53016678:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\CrudWithDapperQuery\\Crud2\\Model\\Course.cs",
+              "RelativeDocumentMoniker": "Crud2\\Model\\Course.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\CrudWithDapperQuery\\Crud2\\Model\\Course.cs",
+              "RelativeToolTip": "Crud2\\Model\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T14:53:07.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\CrudWithDapperQuery\\Crud2\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "Crud2\\Controllers\\CourseController.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\CrudWithDapperQuery\\Crud2\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "Crud2\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T14:57:37.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserResource.resx",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\CrudWithDapperQuery\\Crud2\\SQLQuery\\Course\\UserResource.resx",
+              "RelativeDocumentMoniker": "Crud2\\SQLQuery\\Course\\UserResource.resx",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\CrudWithDapperQuery\\Crud2\\SQLQuery\\Course\\UserResource.resx",
+              "RelativeToolTip": "Crud2\\SQLQuery\\Course\\UserResource.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-18T08:46:43.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserResource.resx",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\CrudWithDapperQuery\\Crud2\\SQLQuery\\Course\\UserResource.resx",
+              "RelativeDocumentMoniker": "Crud2\\SQLQuery\\Course\\UserResource.resx",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\CrudWithDapperQuery\\Crud2\\SQLQuery\\Course\\UserResource.resx",
+              "RelativeToolTip": "Crud2\\SQLQuery\\Course\\UserResource.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-18T10:18:14.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SqlService.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\CrudWithDapperQuery\\Crud2\\Service\\SqlService.cs",
+              "RelativeDocumentMoniker": "Crud2\\Service\\SqlService.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\CrudWithDapperQuery\\Crud2\\Service\\SqlService.cs",
+              "RelativeToolTip": "Crud2\\Service\\SqlService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:10:48.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NewDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\CrudWithDapperQuery\\Crud2\\Database\\NewDbContext.cs",
+              "RelativeDocumentMoniker": "Crud2\\Database\\NewDbContext.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\CrudWithDapperQuery\\Crud2\\Database\\NewDbContext.cs",
+              "RelativeToolTip": "Crud2\\Database\\NewDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T14:49:29.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetCourse.sql ",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\CrudWithDapperQuery\\Crud2\\SQLQuery\\Course\\SQL\\GetCourse.sql",
+              "RelativeDocumentMoniker": "Crud2\\SQLQuery\\Course\\SQL\\GetCourse.sql",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\CrudWithDapperQuery\\Crud2\\SQLQuery\\Course\\SQL\\GetCourse.sql",
+              "RelativeToolTip": "Crud2\\SQLQuery\\Course\\SQL\\GetCourse.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-18T08:22:50.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ISqlService.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\CrudWithDapperQuery\\Crud2\\Service\\IService\\ISqlService.cs",
+              "RelativeDocumentMoniker": "Crud2\\Service\\IService\\ISqlService.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\CrudWithDapperQuery\\Crud2\\Service\\IService\\ISqlService.cs",
+              "RelativeToolTip": "Crud2\\Service\\IService\\ISqlService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:08:31.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\CrudWithDapperQuery\\Crud2\\Program.cs",
+              "RelativeDocumentMoniker": "Crud2\\Program.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\CrudWithDapperQuery\\Crud2\\Program.cs",
+              "RelativeToolTip": "Crud2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T14:39:49.552Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

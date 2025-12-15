@@ -1,0 +1,1 @@
+﻿SELECT u."Id", u."CourseName" FROM "Course" u;

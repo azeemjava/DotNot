@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\arobi\\source\\repos\\OneToMany\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3982F5F4-A2BF-4D40-80A7-2F7C94FD5FA0}|OneToMany\\OneToMany.csproj|c:\\users\\arobi\\source\\repos\\onetomany\\onetomany\\response\\employeeresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3982F5F4-A2BF-4D40-80A7-2F7C94FD5FA0}|OneToMany\\OneToMany.csproj|solutionrelative:onetomany\\response\\employeeresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3982F5F4-A2BF-4D40-80A7-2F7C94FD5FA0}|OneToMany\\OneToMany.csproj|c:\\users\\arobi\\source\\repos\\onetomany\\onetomany\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3982F5F4-A2BF-4D40-80A7-2F7C94FD5FA0}|OneToMany\\OneToMany.csproj|solutionrelative:onetomany\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3982F5F4-A2BF-4D40-80A7-2F7C94FD5FA0}|OneToMany\\OneToMany.csproj|c:\\users\\arobi\\source\\repos\\onetomany\\onetomany\\model\\contactdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3982F5F4-A2BF-4D40-80A7-2F7C94FD5FA0}|OneToMany\\OneToMany.csproj|solutionrelative:onetomany\\model\\contactdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3982F5F4-A2BF-4D40-80A7-2F7C94FD5FA0}|OneToMany\\OneToMany.csproj|c:\\users\\arobi\\source\\repos\\onetomany\\onetomany\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3982F5F4-A2BF-4D40-80A7-2F7C94FD5FA0}|OneToMany\\OneToMany.csproj|solutionrelative:onetomany\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3982F5F4-A2BF-4D40-80A7-2F7C94FD5FA0}|OneToMany\\OneToMany.csproj|c:\\users\\arobi\\source\\repos\\onetomany\\onetomany\\request\\contactdetailrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3982F5F4-A2BF-4D40-80A7-2F7C94FD5FA0}|OneToMany\\OneToMany.csproj|solutionrelative:onetomany\\request\\contactdetailrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3982F5F4-A2BF-4D40-80A7-2F7C94FD5FA0}|OneToMany\\OneToMany.csproj|c:\\users\\arobi\\source\\repos\\onetomany\\onetomany\\request\\employeerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3982F5F4-A2BF-4D40-80A7-2F7C94FD5FA0}|OneToMany\\OneToMany.csproj|solutionrelative:onetomany\\request\\employeerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3982F5F4-A2BF-4D40-80A7-2F7C94FD5FA0}|OneToMany\\OneToMany.csproj|c:\\users\\arobi\\source\\repos\\onetomany\\onetomany\\database\\apidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3982F5F4-A2BF-4D40-80A7-2F7C94FD5FA0}|OneToMany\\OneToMany.csproj|solutionrelative:onetomany\\database\\apidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3982F5F4-A2BF-4D40-80A7-2F7C94FD5FA0}|OneToMany\\OneToMany.csproj|c:\\users\\arobi\\source\\repos\\onetomany\\onetomany\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3982F5F4-A2BF-4D40-80A7-2F7C94FD5FA0}|OneToMany\\OneToMany.csproj|solutionrelative:onetomany\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3982F5F4-A2BF-4D40-80A7-2F7C94FD5FA0}|OneToMany\\OneToMany.csproj|c:\\users\\arobi\\source\\repos\\onetomany\\onetomany\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3982F5F4-A2BF-4D40-80A7-2F7C94FD5FA0}|OneToMany\\OneToMany.csproj|solutionrelative:onetomany\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\OneToMany\\OneToMany\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "OneToMany\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\OneToMany\\OneToMany\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "OneToMany\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAqwEkAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:35:42.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ContactDetailRequest.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\OneToMany\\OneToMany\\Request\\ContactDetailRequest.cs",
+              "RelativeDocumentMoniker": "OneToMany\\Request\\ContactDetailRequest.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\OneToMany\\OneToMany\\Request\\ContactDetailRequest.cs",
+              "RelativeToolTip": "OneToMany\\Request\\ContactDetailRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T15:21:40.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ContactDetail.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\OneToMany\\OneToMany\\Model\\ContactDetail.cs",
+              "RelativeDocumentMoniker": "OneToMany\\Model\\ContactDetail.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\OneToMany\\OneToMany\\Model\\ContactDetail.cs",
+              "RelativeToolTip": "OneToMany\\Model\\ContactDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T15:12:32.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\OneToMany\\OneToMany\\Model\\Employee.cs",
+              "RelativeDocumentMoniker": "OneToMany\\Model\\Employee.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\OneToMany\\OneToMany\\Model\\Employee.cs",
+              "RelativeToolTip": "OneToMany\\Model\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T15:12:08.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeResponse.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\OneToMany\\OneToMany\\Response\\EmployeeResponse.cs",
+              "RelativeDocumentMoniker": "OneToMany\\Response\\EmployeeResponse.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\OneToMany\\OneToMany\\Response\\EmployeeResponse.cs",
+              "RelativeToolTip": "OneToMany\\Response\\EmployeeResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T08:58:39.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "apiDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\OneToMany\\OneToMany\\Database\\apiDbContext.cs",
+              "RelativeDocumentMoniker": "OneToMany\\Database\\apiDbContext.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\OneToMany\\OneToMany\\Database\\apiDbContext.cs",
+              "RelativeToolTip": "OneToMany\\Database\\apiDbContext.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAwAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T15:01:44.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeRequest.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\OneToMany\\OneToMany\\Request\\EmployeeRequest.cs",
+              "RelativeDocumentMoniker": "OneToMany\\Request\\EmployeeRequest.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\OneToMany\\OneToMany\\Request\\EmployeeRequest.cs",
+              "RelativeToolTip": "OneToMany\\Request\\EmployeeRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T15:18:17.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:53016678:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\OneToMany\\OneToMany\\Program.cs",
+              "RelativeDocumentMoniker": "OneToMany\\Program.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\OneToMany\\OneToMany\\Program.cs",
+              "RelativeToolTip": "OneToMany\\Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAuwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:49:19.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\OneToMany\\OneToMany\\appsettings.json",
+              "RelativeDocumentMoniker": "OneToMany\\appsettings.json",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\OneToMany\\OneToMany\\appsettings.json",
+              "RelativeToolTip": "OneToMany\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-12T14:51:12.234Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

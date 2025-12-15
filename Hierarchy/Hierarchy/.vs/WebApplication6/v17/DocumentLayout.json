@@ -1,0 +1,209 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\Hierarchy.csproj|c:\\users\\arobi\\source\\repos\\hierarchy\\webapplication6\\hierarchy.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\Hierarchy.csproj|solutionrelative:webapplication6\\hierarchy.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\WebApplication6.csproj|c:\\users\\arobi\\source\\repos\\hierarchy\\webapplication6\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\WebApplication6.csproj|solutionrelative:webapplication6\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\Hierarchy.csproj|c:\\users\\arobi\\source\\repos\\hierarchy\\webapplication6\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\Hierarchy.csproj|solutionrelative:webapplication6\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\WebApplication6.csproj|c:\\users\\arobi\\source\\repos\\hierarchy\\webapplication6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\WebApplication6.csproj|solutionrelative:webapplication6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\WebApplication6.csproj|c:\\users\\arobi\\source\\repos\\hierarchy\\webapplication6\\controllers\\employeehirarcheystep2controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\WebApplication6.csproj|solutionrelative:webapplication6\\controllers\\employeehirarcheystep2controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\WebApplication6.csproj|c:\\users\\arobi\\source\\repos\\hierarchy\\webapplication6\\controllers\\generaterollid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\WebApplication6.csproj|solutionrelative:webapplication6\\controllers\\generaterollid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\WebApplication6.csproj|c:\\users\\arobi\\source\\repos\\hierarchy\\webapplication6\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\WebApplication6.csproj|solutionrelative:webapplication6\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\WebApplication6.csproj|c:\\users\\arobi\\source\\repos\\hierarchy\\webapplication6\\database\\newdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\WebApplication6.csproj|solutionrelative:webapplication6\\database\\newdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\WebApplication6.csproj|c:\\users\\arobi\\source\\repos\\hierarchy\\webapplication6\\model\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\WebApplication6.csproj|solutionrelative:webapplication6\\model\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\WebApplication6.csproj|c:\\users\\arobi\\source\\repos\\hierarchy\\webapplication6\\request\\employeerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\WebApplication6.csproj|solutionrelative:webapplication6\\request\\employeerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\Hierarchy.csproj|c:\\users\\arobi\\source\\repos\\hierarchy\\webapplication6\\hierarchy.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{B5692998-B15E-4349-806D-BF84A5796470}|WebApplication6\\Hierarchy.csproj|solutionrelative:webapplication6\\hierarchy.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:53016678:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WebApplication6\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\WeatherForecast.cs",
+              "RelativeToolTip": "WebApplication6\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T10:59:01.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NewDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\Database\\NewDbContext.cs",
+              "RelativeDocumentMoniker": "WebApplication6\\Database\\NewDbContext.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\Database\\NewDbContext.cs",
+              "RelativeToolTip": "WebApplication6\\Database\\NewDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:27:59.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebApplication6.csproj",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\Hierarchy.csproj",
+              "RelativeDocumentMoniker": "WebApplication6\\Hierarchy.csproj",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\Hierarchy.csproj",
+              "RelativeToolTip": "WebApplication6\\Hierarchy.csproj",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-19T10:36:40.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeHirarcheyStep2Controller.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\Controllers\\EmployeeHirarcheyStep2Controller.cs",
+              "RelativeDocumentMoniker": "WebApplication6\\Controllers\\EmployeeHirarcheyStep2Controller.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\Controllers\\EmployeeHirarcheyStep2Controller.cs",
+              "RelativeToolTip": "WebApplication6\\Controllers\\EmployeeHirarcheyStep2Controller.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAuwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T10:20:43.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\Model\\Employee.cs",
+              "RelativeDocumentMoniker": "WebApplication6\\Model\\Employee.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\Model\\Employee.cs",
+              "RelativeToolTip": "WebApplication6\\Model\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:28:18.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplication6\\appsettings.json",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\appsettings.json",
+              "RelativeToolTip": "WebApplication6\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-19T10:23:09.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GenerateRollId.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\Controllers\\GenerateRollId.cs",
+              "RelativeDocumentMoniker": "WebApplication6\\Controllers\\GenerateRollId.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\Controllers\\GenerateRollId.cs",
+              "RelativeToolTip": "WebApplication6\\Controllers\\GenerateRollId.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:50:32.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication6\\Program.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\Program.cs",
+              "RelativeToolTip": "WebApplication6\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:23:50.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Company.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\Model\\Company.cs",
+              "RelativeDocumentMoniker": "WebApplication6\\Model\\Company.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\Model\\Company.cs",
+              "RelativeToolTip": "WebApplication6\\Model\\Company.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAiwAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T10:23:09.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EmployeeRequest.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\Request\\EmployeeRequest.cs",
+              "RelativeDocumentMoniker": "WebApplication6\\Request\\EmployeeRequest.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\Request\\EmployeeRequest.cs",
+              "RelativeToolTip": "WebApplication6\\Request\\EmployeeRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:53:53.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WebApplication6",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\Hierarchy.csproj",
+              "RelativeDocumentMoniker": "WebApplication6\\Hierarchy.csproj",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\Hierarchy\\WebApplication6\\Hierarchy.csproj",
+              "RelativeToolTip": "WebApplication6\\Hierarchy.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-19T10:36:49.338Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\arobi\\source\\repos\\OneToOne\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{085A962F-AF45-49C5-A187-112B55C31B3C}|OneToOne\\OneToOne.csproj|c:\\users\\arobi\\source\\repos\\onetoone\\onetoone\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{085A962F-AF45-49C5-A187-112B55C31B3C}|OneToOne\\OneToOne.csproj|solutionrelative:onetoone\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085A962F-AF45-49C5-A187-112B55C31B3C}|OneToOne\\OneToOne.csproj|c:\\users\\arobi\\source\\repos\\onetoone\\onetoone\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{085A962F-AF45-49C5-A187-112B55C31B3C}|OneToOne\\OneToOne.csproj|solutionrelative:onetoone\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085A962F-AF45-49C5-A187-112B55C31B3C}|OneToOne\\OneToOne.csproj|c:\\users\\arobi\\source\\repos\\onetoone\\onetoone\\model\\adhar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{085A962F-AF45-49C5-A187-112B55C31B3C}|OneToOne\\OneToOne.csproj|solutionrelative:onetoone\\model\\adhar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085A962F-AF45-49C5-A187-112B55C31B3C}|OneToOne\\OneToOne.csproj|c:\\users\\arobi\\source\\repos\\onetoone\\onetoone\\databse\\apidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{085A962F-AF45-49C5-A187-112B55C31B3C}|OneToOne\\OneToOne.csproj|solutionrelative:onetoone\\databse\\apidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085A962F-AF45-49C5-A187-112B55C31B3C}|OneToOne\\OneToOne.csproj|c:\\users\\arobi\\source\\repos\\onetoone\\onetoone\\request\\adharrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{085A962F-AF45-49C5-A187-112B55C31B3C}|OneToOne\\OneToOne.csproj|solutionrelative:onetoone\\request\\adharrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085A962F-AF45-49C5-A187-112B55C31B3C}|OneToOne\\OneToOne.csproj|c:\\users\\arobi\\source\\repos\\onetoone\\onetoone\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{085A962F-AF45-49C5-A187-112B55C31B3C}|OneToOne\\OneToOne.csproj|solutionrelative:onetoone\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085A962F-AF45-49C5-A187-112B55C31B3C}|OneToOne\\OneToOne.csproj|c:\\users\\arobi\\source\\repos\\onetoone\\onetoone\\request\\userrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{085A962F-AF45-49C5-A187-112B55C31B3C}|OneToOne\\OneToOne.csproj|solutionrelative:onetoone\\request\\userrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085A962F-AF45-49C5-A187-112B55C31B3C}|OneToOne\\OneToOne.csproj|c:\\users\\arobi\\source\\repos\\onetoone\\onetoone\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{085A962F-AF45-49C5-A187-112B55C31B3C}|OneToOne\\OneToOne.csproj|solutionrelative:onetoone\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\OneToOne\\OneToOne\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "OneToOne\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\OneToOne\\OneToOne\\Controllers\\UserController.cs",
+              "RelativeToolTip": "OneToOne\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAKsAAAAAAAAAAADgv7sAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:26:50.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\OneToOne\\OneToOne\\Model\\User.cs",
+              "RelativeDocumentMoniker": "OneToOne\\Model\\User.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\OneToOne\\OneToOne\\Model\\User.cs",
+              "RelativeToolTip": "OneToOne\\Model\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:08:28.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdharRequest.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\OneToOne\\OneToOne\\Request\\AdharRequest.cs",
+              "RelativeDocumentMoniker": "OneToOne\\Request\\AdharRequest.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\OneToOne\\OneToOne\\Request\\AdharRequest.cs",
+              "RelativeToolTip": "OneToOne\\Request\\AdharRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:23:28.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserRequest.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\OneToOne\\OneToOne\\Request\\UserRequest.cs",
+              "RelativeDocumentMoniker": "OneToOne\\Request\\UserRequest.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\OneToOne\\OneToOne\\Request\\UserRequest.cs",
+              "RelativeToolTip": "OneToOne\\Request\\UserRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:13:28.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Adhar.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\OneToOne\\OneToOne\\Model\\Adhar.cs",
+              "RelativeDocumentMoniker": "OneToOne\\Model\\Adhar.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\OneToOne\\OneToOne\\Model\\Adhar.cs",
+              "RelativeToolTip": "OneToOne\\Model\\Adhar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:10:11.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "apiDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\OneToOne\\OneToOne\\Databse\\apiDbContext.cs",
+              "RelativeDocumentMoniker": "OneToOne\\Databse\\apiDbContext.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\OneToOne\\OneToOne\\Databse\\apiDbContext.cs",
+              "RelativeToolTip": "OneToOne\\Databse\\apiDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T08:44:15.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\OneToOne\\OneToOne\\Program.cs",
+              "RelativeDocumentMoniker": "OneToOne\\Program.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\OneToOne\\OneToOne\\Program.cs",
+              "RelativeToolTip": "OneToOne\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T06:44:16.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\OneToOne\\OneToOne\\appsettings.json",
+              "RelativeDocumentMoniker": "OneToOne\\appsettings.json",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\OneToOne\\OneToOne\\appsettings.json",
+              "RelativeToolTip": "OneToOne\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-11T06:45:01.007Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

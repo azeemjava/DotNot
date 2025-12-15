@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "ManyToMany.Controllers.StudentController",
+    "Method": "Create",
+    "RelativePath": "api/Student/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ManyToMany.Request.StudentRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ManyToMany.Controllers.StudentController",
+    "Method": "GetAll",
+    "RelativePath": "api/Student/getAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

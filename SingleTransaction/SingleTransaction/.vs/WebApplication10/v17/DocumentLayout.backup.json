@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\arobi\\source\\repos\\WebApplication10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE518E23-ACAD-46A1-802B-5422B866FDAE}|WebApplication10\\WebApplication10.csproj|c:\\users\\arobi\\source\\repos\\webapplication10\\webapplication10\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE518E23-ACAD-46A1-802B-5422B866FDAE}|WebApplication10\\WebApplication10.csproj|solutionrelative:webapplication10\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE518E23-ACAD-46A1-802B-5422B866FDAE}|WebApplication10\\WebApplication10.csproj|c:\\users\\arobi\\source\\repos\\webapplication10\\webapplication10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE518E23-ACAD-46A1-802B-5422B866FDAE}|WebApplication10\\WebApplication10.csproj|solutionrelative:webapplication10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE518E23-ACAD-46A1-802B-5422B866FDAE}|WebApplication10\\WebApplication10.csproj|c:\\users\\arobi\\source\\repos\\webapplication10\\webapplication10\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FE518E23-ACAD-46A1-802B-5422B866FDAE}|WebApplication10\\WebApplication10.csproj|solutionrelative:webapplication10\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE518E23-ACAD-46A1-802B-5422B866FDAE}|WebApplication10\\WebApplication10.csproj|c:\\users\\arobi\\source\\repos\\webapplication10\\webapplication10\\database\\newdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE518E23-ACAD-46A1-802B-5422B866FDAE}|WebApplication10\\WebApplication10.csproj|solutionrelative:webapplication10\\database\\newdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE518E23-ACAD-46A1-802B-5422B866FDAE}|WebApplication10\\WebApplication10.csproj|c:\\users\\arobi\\source\\repos\\webapplication10\\webapplication10\\request\\studentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE518E23-ACAD-46A1-802B-5422B866FDAE}|WebApplication10\\WebApplication10.csproj|solutionrelative:webapplication10\\request\\studentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE518E23-ACAD-46A1-802B-5422B866FDAE}|WebApplication10\\WebApplication10.csproj|c:\\users\\arobi\\source\\repos\\webapplication10\\webapplication10\\model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE518E23-ACAD-46A1-802B-5422B866FDAE}|WebApplication10\\WebApplication10.csproj|solutionrelative:webapplication10\\model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE518E23-ACAD-46A1-802B-5422B866FDAE}|WebApplication10\\WebApplication10.csproj|c:\\users\\arobi\\source\\repos\\webapplication10\\webapplication10\\response\\studentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE518E23-ACAD-46A1-802B-5422B866FDAE}|WebApplication10\\WebApplication10.csproj|solutionrelative:webapplication10\\response\\studentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:53016678:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\WebApplication10\\WebApplication10\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "WebApplication10\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\WebApplication10\\WebApplication10\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "WebApplication10\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T10:23:18.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentRequest.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\WebApplication10\\WebApplication10\\Request\\StudentRequest.cs",
+              "RelativeDocumentMoniker": "WebApplication10\\Request\\StudentRequest.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\WebApplication10\\WebApplication10\\Request\\StudentRequest.cs",
+              "RelativeToolTip": "WebApplication10\\Request\\StudentRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T07:08:54.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NewDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\WebApplication10\\WebApplication10\\Database\\NewDbContext.cs",
+              "RelativeDocumentMoniker": "WebApplication10\\Database\\NewDbContext.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\WebApplication10\\WebApplication10\\Database\\NewDbContext.cs",
+              "RelativeToolTip": "WebApplication10\\Database\\NewDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T06:54:11.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\WebApplication10\\WebApplication10\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplication10\\appsettings.json",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\WebApplication10\\WebApplication10\\appsettings.json",
+              "RelativeToolTip": "WebApplication10\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-25T07:00:41.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\WebApplication10\\WebApplication10\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication10\\Program.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\WebApplication10\\WebApplication10\\Program.cs",
+              "RelativeToolTip": "WebApplication10\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T06:57:30.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\WebApplication10\\WebApplication10\\Model\\Student.cs",
+              "RelativeDocumentMoniker": "WebApplication10\\Model\\Student.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\WebApplication10\\WebApplication10\\Model\\Student.cs",
+              "RelativeToolTip": "WebApplication10\\Model\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T07:04:48.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentResponse.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\WebApplication10\\WebApplication10\\Response\\StudentResponse.cs",
+              "RelativeDocumentMoniker": "WebApplication10\\Response\\StudentResponse.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\WebApplication10\\WebApplication10\\Response\\StudentResponse.cs",
+              "RelativeToolTip": "WebApplication10\\Response\\StudentResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T07:11:27.886Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

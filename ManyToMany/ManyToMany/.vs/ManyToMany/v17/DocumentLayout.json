@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\arobi\\source\\repos\\ManyToMany\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05177BF4-F6EB-42FC-9BB8-C4BADC61DC9F}|ManyToMany\\ManyToMany.csproj|c:\\users\\arobi\\source\\repos\\manytomany\\manytomany\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05177BF4-F6EB-42FC-9BB8-C4BADC61DC9F}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05177BF4-F6EB-42FC-9BB8-C4BADC61DC9F}|ManyToMany\\ManyToMany.csproj|c:\\users\\arobi\\source\\repos\\manytomany\\manytomany\\request\\studentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05177BF4-F6EB-42FC-9BB8-C4BADC61DC9F}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\request\\studentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05177BF4-F6EB-42FC-9BB8-C4BADC61DC9F}|ManyToMany\\ManyToMany.csproj|c:\\users\\arobi\\source\\repos\\manytomany\\manytomany\\model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05177BF4-F6EB-42FC-9BB8-C4BADC61DC9F}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05177BF4-F6EB-42FC-9BB8-C4BADC61DC9F}|ManyToMany\\ManyToMany.csproj|c:\\users\\arobi\\source\\repos\\manytomany\\manytomany\\model\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05177BF4-F6EB-42FC-9BB8-C4BADC61DC9F}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\model\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05177BF4-F6EB-42FC-9BB8-C4BADC61DC9F}|ManyToMany\\ManyToMany.csproj|c:\\users\\arobi\\source\\repos\\manytomany\\manytomany\\model\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05177BF4-F6EB-42FC-9BB8-C4BADC61DC9F}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\model\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05177BF4-F6EB-42FC-9BB8-C4BADC61DC9F}|ManyToMany\\ManyToMany.csproj|c:\\users\\arobi\\source\\repos\\manytomany\\manytomany\\enum\\coursetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05177BF4-F6EB-42FC-9BB8-C4BADC61DC9F}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\enum\\coursetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05177BF4-F6EB-42FC-9BB8-C4BADC61DC9F}|ManyToMany\\ManyToMany.csproj|c:\\users\\arobi\\source\\repos\\manytomany\\manytomany\\database\\apidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05177BF4-F6EB-42FC-9BB8-C4BADC61DC9F}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\database\\apidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05177BF4-F6EB-42FC-9BB8-C4BADC61DC9F}|ManyToMany\\ManyToMany.csproj|c:\\users\\arobi\\source\\repos\\manytomany\\manytomany\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05177BF4-F6EB-42FC-9BB8-C4BADC61DC9F}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05177BF4-F6EB-42FC-9BB8-C4BADC61DC9F}|ManyToMany\\ManyToMany.csproj|c:\\users\\arobi\\source\\repos\\manytomany\\manytomany\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{05177BF4-F6EB-42FC-9BB8-C4BADC61DC9F}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05177BF4-F6EB-42FC-9BB8-C4BADC61DC9F}|ManyToMany\\ManyToMany.csproj|c:\\users\\arobi\\source\\repos\\manytomany\\manytomany\\manytomany.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{05177BF4-F6EB-42FC-9BB8-C4BADC61DC9F}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\manytomany.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:53016678:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentCourse.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\ManyToMany\\ManyToMany\\Model\\StudentCourse.cs",
+              "RelativeDocumentMoniker": "ManyToMany\\Model\\StudentCourse.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\ManyToMany\\ManyToMany\\Model\\StudentCourse.cs",
+              "RelativeToolTip": "ManyToMany\\Model\\StudentCourse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T15:17:12.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\ManyToMany\\ManyToMany\\Model\\Student.cs",
+              "RelativeDocumentMoniker": "ManyToMany\\Model\\Student.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\ManyToMany\\ManyToMany\\Model\\Student.cs",
+              "RelativeToolTip": "ManyToMany\\Model\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T15:16:30.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CourseType.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\ManyToMany\\ManyToMany\\Enum\\CourseType.cs",
+              "RelativeDocumentMoniker": "ManyToMany\\Enum\\CourseType.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\ManyToMany\\ManyToMany\\Enum\\CourseType.cs",
+              "RelativeToolTip": "ManyToMany\\Enum\\CourseType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T05:52:50.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\ManyToMany\\ManyToMany\\Model\\Course.cs",
+              "RelativeDocumentMoniker": "ManyToMany\\Model\\Course.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\ManyToMany\\ManyToMany\\Model\\Course.cs",
+              "RelativeToolTip": "ManyToMany\\Model\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T15:16:39.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentRequest.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\ManyToMany\\ManyToMany\\Request\\StudentRequest.cs",
+              "RelativeDocumentMoniker": "ManyToMany\\Request\\StudentRequest.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\ManyToMany\\ManyToMany\\Request\\StudentRequest.cs",
+              "RelativeToolTip": "ManyToMany\\Request\\StudentRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T06:06:23.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\ManyToMany\\ManyToMany\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "ManyToMany\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\ManyToMany\\ManyToMany\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "ManyToMany\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAowFMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T06:13:04.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "apiDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\ManyToMany\\ManyToMany\\Database\\apiDbContext.cs",
+              "RelativeDocumentMoniker": "ManyToMany\\Database\\apiDbContext.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\ManyToMany\\ManyToMany\\Database\\apiDbContext.cs",
+              "RelativeToolTip": "ManyToMany\\Database\\apiDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T14:55:02.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\ManyToMany\\ManyToMany\\Program.cs",
+              "RelativeDocumentMoniker": "ManyToMany\\Program.cs",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\ManyToMany\\ManyToMany\\Program.cs",
+              "RelativeToolTip": "ManyToMany\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T14:47:31.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ManyToMany.http",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\ManyToMany\\ManyToMany\\ManyToMany.http",
+              "RelativeDocumentMoniker": "ManyToMany\\ManyToMany.http",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\ManyToMany\\ManyToMany\\ManyToMany.http",
+              "RelativeToolTip": "ManyToMany\\ManyToMany.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-13T14:56:38.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\arobi\\source\\repos\\ManyToMany\\ManyToMany\\appsettings.json",
+              "RelativeDocumentMoniker": "ManyToMany\\appsettings.json",
+              "ToolTip": "C:\\Users\\arobi\\source\\repos\\ManyToMany\\ManyToMany\\appsettings.json",
+              "RelativeToolTip": "ManyToMany\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-13T14:48:57.583Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
